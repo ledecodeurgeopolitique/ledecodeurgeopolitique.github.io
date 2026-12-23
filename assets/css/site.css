@@ -133,6 +133,6 @@ footer h3{color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-s
 .hv6-nav a{color:#f0e8d2}.hv6-nav a:hover{color:var(--gold)}
 .ring-viewport{height:660px}
 .ring-card{width:min(78vw,320px);height:min(138.7vw,569px);margin:calc(min(138.7vw,569px)/-2) 0 0 calc(min(78vw,320px)/-2)}
-.ring-card img{object-fit:cover;object-position:center}
+.ring-card{width:318px;height:565px;margin:-282px 0 0 -159px}.ring-viewport{height:690px}.ring-card img{object-fit:cover;object-position:center}@media(max-width:760px){.ring-card{width:min(74vw,300px);height:min(131vw,533px);margin:calc(min(131vw,533px)/-2) 0 0 calc(min(74vw,300px)/-2)}.ring-viewport{height:650px}}
 .clip img{aspect-ratio:9/16;object-position:center}
 @media(max-width:760px){.hv6-banner{background-position:62% 26%}.hv6-in{min-height:480px;padding-bottom:36px}.hv6-top span{display:none}.hv6-top{justify-content:flex-end}.hv6-name{font-size:clamp(2.7rem,13vw,4rem)}.hv6-nav .wrap{justify-content:flex-start;gap:22px}.ring-viewport{height:640px}}
