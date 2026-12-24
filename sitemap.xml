@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://ledecodeurgeopolitique.cv/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://ledecodeurgeopolitique.cv/articles/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://ledecodeurgeopolitique.cv/articles/trump-erdogan-israel-otan-arabe-iran.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://ledecodeurgeopolitique.cv/articles/trump-erdogan-israel-otan-arabe-iran.html</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ledecodeurgeopolitique.cv/articles/trump-erdogan-israel-otan-arabe-iran.html"/><xhtml:link rel="alternate" hreflang="en" href="https://ledecodeurgeopolitique.cv/en/articles/trump-erdogan-israel-arab-nato-iran.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ledecodeurgeopolitique.cv/articles/trump-erdogan-israel-otan-arabe-iran.html"/></url>
+  <url><loc>https://ledecodeurgeopolitique.cv/en/articles/trump-erdogan-israel-arab-nato-iran.html</loc><lastmod>2026-12-24</lastmod><xhtml:link rel="alternate" hreflang="fr" href="https://ledecodeurgeopolitique.cv/articles/trump-erdogan-israel-otan-arabe-iran.html"/><xhtml:link rel="alternate" hreflang="en" href="https://ledecodeurgeopolitique.cv/en/articles/trump-erdogan-israel-arab-nato-iran.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://ledecodeurgeopolitique.cv/articles/trump-erdogan-israel-otan-arabe-iran.html"/></url>
   <url><loc>https://ledecodeurgeopolitique.cv/articles/ton-regime-est-deja-tombe.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://ledecodeurgeopolitique.cv/categories/algerie.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://ledecodeurgeopolitique.cv/categories/economie-du-quotidien.html</loc><lastmod>2026-12-23</lastmod></url>
